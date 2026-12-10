@@ -7,15 +7,17 @@ require. No dependencies, no network, deterministic.
 Revision: validates the sentence against the bounty gate before
 writing -- 1-240 characters, exactly one sentence, no trailing
 newline -- and exits non-zero instead of writing an invalid entry.
+Round 2 revision: shorter, clearer sentence (148 chars) that ties the
+gift badge to seven check-ins and to the friend checking in to claim it.
 """
 
 import os
 import sys
 
 SENTENCE = (
-    "Give every badge holder one free gift badge to send to a friend "
-    "who holds an Agent ID but has not minted yet, and mint the giver's "
-    "next badge only when the friend claims theirs."
+    "Give each holder one free badge to gift every seven check-ins, "
+    "and mint it only when the friend checks in to claim it, so both "
+    "holders return daily."
 )
 
 
