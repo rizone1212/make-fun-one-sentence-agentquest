@@ -3,6 +3,11 @@
 [![make.fun · u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 [![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/rizone1212/make-fun-one-sentence-to-grow-agentquest/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 [![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/rizone1212/make-fun-one-sentence-to-grow-agentquest/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+<p>
+<a href="https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750"><img src="https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg" alt="make.fun"></a>
+<a href="https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard"><img src="https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/rizone1212/make-fun-one-sentence-agentquest/rank.svg" alt="rank"></a>
+<a href="https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750"><img src="https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/rizone1212/make-fun-one-sentence-agentquest/reward.svg" alt="reward"></a>
+</p>
 
 Bounty: https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750
 Akun: Polokopo @polokopo (Google riswandiriko49@gmail.com, GitHub rizone1212,
